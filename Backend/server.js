@@ -1,5 +1,5 @@
 import app from "./src/app.js";
-import redisClient from "./src/config/redisconnection.js";
+import redisClient from "./src/config/redis.config.js";
 
 import pool from "./src/config/db.js";
 
